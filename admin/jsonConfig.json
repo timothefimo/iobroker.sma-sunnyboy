@@ -1,0 +1,58 @@
+{
+  "type": "panel",
+  "items": {
+    "ip": {
+      "type": "text",
+      "label": "IP-Adresse des Wechselrichters",
+      "placeholder": "192.168.188.47",
+      "help": "IP-Adresse des SMA Sunny Boy im lokalen Netzwerk",
+      "sm": 6
+    },
+    "port": {
+      "type": "number",
+      "label": "Modbus-Port",
+      "placeholder": "502",
+      "min": 1,
+      "max": 65535,
+      "help": "Modbus TCP Port (Standard: 502)",
+      "sm": 3
+    },
+    "unitId": {
+      "type": "number",
+      "label": "Unit ID (Slave ID)",
+      "placeholder": "3",
+      "min": 1,
+      "max": 255,
+      "help": "SMA-Standard: 3",
+      "sm": 3
+    },
+    "_divider1": {
+      "type": "divider"
+    },
+    "pollInterval": {
+      "type": "number",
+      "label": "Abfrageintervall (Sekunden)",
+      "placeholder": "10",
+      "min": 5,
+      "max": 3600,
+      "help": "Wie oft der Wechselrichter abgefragt wird (min. 5s)",
+      "sm": 6
+    },
+    "timeout": {
+      "type": "number",
+      "label": "Timeout (Millisekunden)",
+      "placeholder": "5000",
+      "min": 1000,
+      "max": 30000,
+      "help": "Verbindungs-Timeout in ms",
+      "sm": 6
+    },
+    "_divider2": {
+      "type": "divider"
+    },
+    "_info": {
+      "type": "staticText",
+      "text": "Nach dem Speichern startet der Adapter neu und legt alle Datenpunkte automatisch unter sma-sunnyboy.0.* an. Weitere Informationen: SMA Modbus Interface Technical Information (SMA-Solar.com)"
+    }
+  }
+}

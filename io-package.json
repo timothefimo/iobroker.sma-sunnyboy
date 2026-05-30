@@ -1,0 +1,60 @@
+{
+  "common": {
+    "name": "sma-sunnyboy",
+    "version": "1.0.0",
+    "title": "SMA Sunny Boy",
+    "titleLang": {
+      "de": "SMA Sunny Boy Wechselrichter",
+      "en": "SMA Sunny Boy Inverter"
+    },
+    "desc": {
+      "de": "Liest alle Datenpunkte eines SMA Sunny Boy Wechselrichters via Modbus TCP aus",
+      "en": "Reads all data points from a SMA Sunny Boy inverter via Modbus TCP"
+    },
+    "authors": ["Custom"],
+    "keywords": ["SMA", "Sunny Boy", "Modbus", "PV", "Solar", "Wechselrichter"],
+    "license": "MIT",
+    "platform": "Javascript/Node.js",
+    "main": "main.js",
+    "icon": "admin/sma-sunnyboy.png",
+    "enabled": true,
+    "mode": "daemon",
+    "type": "hardware",
+    "messagebox": false,
+    "noConfig": false,
+    "adminUI": {
+      "config": "json"
+    }
+  },
+  "native": {
+    "ip": "192.168.188.47",
+    "port": 502,
+    "unitId": 3,
+    "pollInterval": 10,
+    "timeout": 5000
+  },
+  "objects": [],
+  "instanceObjects": [
+    {
+      "_id": "info",
+      "type": "channel",
+      "common": {
+        "name": "Verbindungsinformationen"
+      },
+      "native": {}
+    },
+    {
+      "_id": "info.connection",
+      "type": "state",
+      "common": {
+        "name": "Verbindung aktiv",
+        "type": "boolean",
+        "role": "indicator.connected",
+        "read": true,
+        "write": false,
+        "def": false
+      },
+      "native": {}
+    }
+  ]
+}

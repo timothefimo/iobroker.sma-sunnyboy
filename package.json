@@ -1,0 +1,22 @@
+{
+  "name": "iobroker.sma-sunnyboy",
+  "version": "1.0.0",
+  "description": "ioBroker Adapter für SMA Sunny Boy Wechselrichter via Modbus TCP",
+  "author": "Custom",
+  "license": "MIT",
+  "main": "main.js",
+  "keywords": [
+    "ioBroker",
+    "SMA",
+    "Sunny Boy",
+    "Modbus",
+    "PV",
+    "Solar"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "modbus-serial": "^8.0.25"
+  }
+}
