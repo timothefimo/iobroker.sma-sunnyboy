@@ -196,7 +196,7 @@ class SmaSunnyBoy extends utils.Adapter {
         for (const group of groups) {
             try {
                 let rawData;
-                const startAddress = group[0].address - 1; // Modbus ist 0-basiert
+                const startAddress = group[0].address; // modbus-serial erwartet die Dokumentationsadresse direkt
                 const totalLength  = group[group.length - 1].address + group[group.length - 1].length - group[0].address;
 
                 if (group[0].fc === 4) {
